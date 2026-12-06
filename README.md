@@ -6,5 +6,6 @@ The low-pass filter had a simulated pole of 92.44 kHz against a 93 kHz design ta
 
 ## Open the project
 
-- **KiCad 10.0** — Open [Hw5_PCB.kicad_pro](Hw5_PCB.kicad_pro) to access the schematic and PCB layout.
-- **LTspice** — Open [General_Filter.asc](General_Filter.asc) and [Low_pass_filter.asc](Low_pass_filter.asc) to inspect and run the simulations.
+- **KiCad 10.0** — Open [PCB.kicad_pro](ADA4610_active_filter_PCB/PCB.kicad_pro) to access the schematic and PCB layout.
+- **LTspice** — Open [General_Filter.asc](ADA4610_active_filter_PCB/General_Filter.asc) and [Low_pass_filter.asc](ADA4610_active_filter_PCB/Low_pass_filter.asc) to run the simulations.
+- [Design report (PDF)](ADA4610_active_filter_PCB/REPORT.pdf)
