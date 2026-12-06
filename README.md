@@ -1,6 +1,6 @@
 # ADA4610 Active Filter PCB
 
-EECE 311 project at the American University of Beirut. I derived the transfer functions for two ADA4610 op-amp filters, checked their frequency response and stability in LTspice, and routed the general filter PCB in KiCad.
+I derived the transfer functions for two ADA4610 op-amp filters, checked their frequency response and stability in LTspice, and routed the general filter PCB in KiCad.
 
 The low-pass filter had a simulated pole of 92.44 kHz against a 93 kHz design target, with a simulated phase margin of 67.67°.
 
